@@ -1,4 +1,4 @@
-The Simpsons Hit & Run - Revamped! (Android)
+Les Simpsons: Hit & Run - Revamped! (Android)
 https://github.com/nicksevarg/The-Simpsons-Hit-and-Run-Revamped
 --------------------------------------------
 
@@ -195,8 +195,6 @@ Rendu des ombres de nuages.
 🔬 Fonctionnalités à venir
 --------------------------------------------
 
-Affinage de la compatibilité pour d'autres langues.
-
-Recherche d'une compatibilité possible avec les données de jeu des versions PS2, GameCube et Xbox.
-
-Extraction automatique des données du jeu à partir des fichiers d'image disque.
+Plugins de mods / compatibilité
+Extraction automatique des données de jeu à partir des fichiers d'image disque.
+Portage iOS (en phase initiale)

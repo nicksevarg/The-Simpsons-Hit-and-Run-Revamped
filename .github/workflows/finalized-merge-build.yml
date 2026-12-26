@@ -1,5 +1,5 @@
-name: Optimisation and Fixes [v1.03]
-run-name: "Optimisation and Fixes [v1.03]"
+name: README Translations and Corrections [v1.03]
+run-name: "README Translations and Corrections [v1.03]"
 
 on:
   push:
@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   build:
-    name: Optimisation and Fixes APK
+    name: README Translations and Corrections [v1.03]
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

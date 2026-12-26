@@ -1,4 +1,4 @@
-# The Simpsons Hit & Run - Revamped! (Android)
+# Die Simpsons: Hit & Run - Revamped! (Android)
 
 **Sprache:** [🇬🇧 English](README.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇪🇸 Español](README.es.md)
 
@@ -152,7 +152,6 @@ Einige Funktionen bleiben experimentell und können je nach Gerät variieren:
 
 ## 🔬 Zukünftige Funktionen
 
-- Verfeinerung der Kompatibilität für weitere Sprachen.
-- Erforschung einer möglichen Kompatibilität mit Spieldaten der PS2-, GameCube- und Xbox-Releases.
-- Automatische Extraktion von Spieldaten aus Disc-Image-Dateien.
-- iOS-Portierung (derzeit in der Anfangsphase).
+- Mod-Plugins / Kompatibilität
+- Automatische Extraktion von Spieldaten aus Disk-Image-Dateien.
+- iOS-Portierung (in der Anfangsphase)
